@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Denis.
 
-<!--
-**Denis-pyth/Denis-pyth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a backend developer focused on building APIs with Node.js and TypeScript.
 
-Here are some ideas to get you started:
+Currently improving my understanding of backend architecture and databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech I use:
+- Node.js
+- Express
+- TypeScript
+- Prisma
+- PostgreSQL
+- Redis
+
+Projects
+Blog API – REST API with authentication and role-based access control  
+Ecommerce API – backend service for product and order management
+
+Currently learning:
+- Prisma
+- Docker
